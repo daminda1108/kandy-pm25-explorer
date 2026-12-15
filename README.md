@@ -6,6 +6,12 @@ a WHO-anchored scale, regional background vs what the valley adds), detail in a 
 Data) and time along the bottom (this day hour by hour, every day since 2019). Design "A / The Valley", 2026-10-29; the
 previous design is kept as git tag `v2-valley-breathes`.
 
+> **Correction notice (2026-12-15).** The model shown here is the pre-audit version. A post-defence audit found its
+> comparison with the CEA Kandy station was not independent (the station's 2019 to mid-2021 data had been used to fit
+> it). Re-done without that leak, a corrected model follows the station's day-to-day variation (daily r about 0.66) but
+> no better than free global products within months; its level is not identified (about 15.5–19.1 µg/m³, 2019–2023)
+> and its 90 % range covers about 80 % of hours. The site will be rebuilt on the corrected model.
+
 **No backend.** The production model is T-locked, `PM = B + max(T−B,0)·P + min(T−B,0) + ε(P−1)`, so the browser
 rebuilds any hour exactly from a compact payload (month chunks loaded on demand; first visit ≈ 3 MB).
 
